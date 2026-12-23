@@ -3,102 +3,189 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FLAWA WEAR | Limited Drops</title>
-    <link rel="icon" type="image/png" href="images/favicon1.png">
+    <title>Yvonne's Portfolio</title>
+        <!-- This adds your custom icon to the browser tab! -->
+    <link rel="icon" type="image/png" href="favicon.png">
+        <!-- Open Graph tags for social media previews -->
+    <meta property="og:title" content="Yvonne Wambui | Web Developer Portfolio">
+    <meta property="og:description" content="A minimalist portfolio showcasing my work, experience, and projects. Built with HTML & CSS.">
+    <meta property="og:image" content="https://yena361.github.io/portfolio/images/portrait.jpg">
+    <meta property="og:type" content="website">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <!-- SCROLLING MARQUEE (The Maximalist Touch) -->
-    <div class="marquee">
-        <div class="marquee-content">
-            LIMITED EDITION DROP • NEW CAMPAIGN LIVE • FLAWA WEAR • NATIONWIDE SHIPPING • LIMITED EDITION DROP • NEW CAMPAIGN LIVE • FLAWA WEAR • NATIONWIDE SHIPPING •
-        </div>
-    </div>
-
-    <!-- NAVIGATION -->
-     <!-- NAVIGATION -->
+        <!-- NAVIGATION BAR -->
     <nav class="navbar">
-        <div class="logo">
-
-            <a href="index.html">
-                <img src="images/logo.png" alt="Flawa Wear Logo" class="brand-logo">
-            </a>
-            </div>
-        <ul class="nav-links">
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
+        <a href="#about">About</a>
+        <a href="#work experience">Work experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">My Work</a>
+        <a href="#contact">Contact</a>
     </nav>
 
-
-    <!-- HERO SECTION -->
-    <header class="hero">
-        <h1>REACTIONS THAT <span class="highlight">WEAR WELL</span>.</h1>
-        <p>PREMIUM SWEATSHIRTS. CUSTOM TEES. LIMITED DROPS.</p>
-        <a href="#collection" class="cta-btn">SHOP THE DROP &rarr;</a>
+    <header>
+        <h1>Hi, I'm Yvonne Wambui</h1>
+                <img src="images/portrait.jpg" alt="Portrait of Yvonne Wambui" class="profile-pic">
+        <p>A web developer building clean, simple websites that ensure accurate<br> representation of individuality and proffesionalism.</p>
     </header>
 
-    <!-- COLLECTION SECTION -->
-    <section id="collection" class="collection">
-        <h2 class="section-title">THE COLLECTION</h2>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I took up ICT as a course but advanced to the point where finding solutions,to recurring issues,has become a hobby for me.<br> I aim to be able to find solutions to issues that affect global technology and assist with making tech easily accessible to students and interested persons.</p>
+  <!-- THIS IS YOUR NEW RESUME BUTTON -->
+        <a href="resume.pdf" class="resume-btn" download>Download My Resume</a>
         
-        <div class="product-grid">
+    </section>
+        <!-- WORK EXPERIENCE SECTION -->
+    <section id="work experience">
+        <h2>Work Experience</h2>
+        
+        <div class="work experience-container">
             
-            <!-- PRODUCT 1 -->
-            <div class="product-card">
-                <div class="image-box">
-                    <!-- Make sure your image is named sweatshirt1.jpg -->
-                    <img src="images/sweatshirt1.jpg" alt="Limited Edition Sweatshirt">
+            <!-- YOUR ATTACHMENT / INTERNSHIP -->
+            <div class="work experience-card">
+                <div class="exp-header">
+                    <h3> Intern</h3>
+                    <span class="exp-date">september 2025- December 2025</span>
                 </div>
-                <div class="card-info">
-                    <h3>LIMITED EDITION</h3>
-                    <p class="category">SWEATSHIRTS</p>
-                    <p class="description">Fleece and cotton sweatshirts available. Sweatshirt customisation is available.</p>
+                <h4>Nairobi water and sewerage company</h4>
+                <ul>
+                    <li>Assisted in performing routine maintenances.</li>
+                    <li>Collaborated with the team to integrate users to the identity management ssystem. </li>
+                    <li>Gained hands-on experience in automated onboarding, networking, troubleshooting of office appliances, device maintenance and data recovery.</li>
+                </ul>
+            </div>
+    </section>
+        <!-- SKILLS SECTION -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            
+            <div class="skill-category">
+                <h3>Frontend</h3>
+                <div class="skill-tags">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Responsive Design</span>
+                    <span class="tag">web hosting</span>
+                    <span class="tag">Hosting and deploying php appications</span>
+                    
                 </div>
             </div>
 
-            <!-- PRODUCT 2 -->
-            <div class="product-card">
-                <div class="image-box">
-                    <img src="images/tshirt1.jpg" alt=" Cotton T-Shirt">
-                </div>
-                <div class="card-info">
-                    <h3>Flawa wear T-shirt</h3>
-                    <p class="category">T-SHIRTS</p>
-                    <p class="description">Heavyweight cotton with bold Flawa Wear branding.</p>
-                </div>
-            </div>
-
-             <!-- PRODUCT 3 -->
-            <div class="product-card">
-                <div class="image-box">
-                    <img src="images/hoodie.jpg" alt="Fleece and Cotton hoodies">
-                </div>
-                <div class="card-info">
-                    <h3>Fleece and cotton hoodies</h3>
-                    <p class="category">HOODIE</p>
-                    <p class="description">Heavyweight cotton/Fleece hoodies.</p>
+            <div class="skill-category">
+                <h3>Tools & Workflow</h3>
+                <div class="skill-tags">
+                    <span class="tag">AWS S3 & EC2</span>
+                    <span class="tag">VS Code</span>
+                    <span class="tag">Git & GitHub</span>
+                    <span class="tag">Live Server</span>
+                    <span class="tag">Figma</span>
                 </div>
             </div>
 
-            <!-- PRODUCT 4 -->
-            <div class="product-card">
-                <div class="image-box">
-                    <img src="images/campaign.jpg" alt="Campaign Branding">
-                </div>
-                <div class="card-info">
-                    <h3>CAMPAIGN DROP</h3>
-                    <p class="category">BRANDING</p>
-                    <p class="description">Custom pieces designed for our latest visual campaign.</p>
+            <div class="skill-category">
+                <h3>Currently Learning</h3>
+                <div class="skill-tags">
+                    <span class="tag">React</span>
+                    <span class="tag">Backend APIs</span>
+                    <span class="tag">Database Management</span>
                 </div>
             </div>
 
         </div>
     </section>
 
-    <footer>
-        <p>&copy; 2026 FLAWA WEAR. ALL RIGHTS RESERVED.</p>
-    </footer>
+    <section id="work">
+        <h2>My Work</h2>
+        <div class="image-gallery">
+            
+            <div class="image-card">
+                <!-- These are placeholder images so it works instantly! -->
+                <img src="images/student.jpg" alt="Project 1">
+                <h3>Project One</h3>
+                <p>I created this system to solve parent stress and confusion during students going home season.<br>This system allows for real-time tracking of students in transit, secure login for parents and privacy added for the students,<br>authorised access by the school principal, access to certified tansport<br> services and accurate pick-up and drop-off timestamps</p>
+            </div>
 
+            <div class="image-card">
+                <img src="images/portrait.jpg" alt="Project 2">
+                <h3>Project Two</h3>
+                <p>A personal portfolio page that displays my accomplished projects and resume.</p>
+            </div>
+
+             <div class="image-card">
+                <img src="logo.jpg" alt="Project 3">
+                <h3>Project three</h3>
+                <p>A streetstyle clothing brand platform to gain more customers and brand identity.</p>
+                <a href="https://yena361.github.io/FlawaWear/index.html" target="_blank" class="project-link-card">
+                <span class="link-arrow">Visit Site →</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+       <    <!-- CONTACT FORM SECTION -->
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <p class="contact-intro">Have a question, a project idea, or just want to say hi? Drop a message below.</p>
+    
+               <!-- ADD id="contact-form" HERE -->
+        <form id="contact-form" action="https://formspree.io/f/xeakplay" method="POST" class="contact-form">
+            
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email Address" required>
+            <textarea name="message" placeholder="How can I help you?" rows="5" required></textarea>
+            
+            <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+
+        <!-- ADD THIS SUCCESS MESSAGE RIGHT BELOW THE FORM -->
+        <div id="success-message" class="success-message">
+            Message sent successfully! I'll get back to you soon. 💜
+        </div>
+    </section>
+      <footer>
+        <p>Prefer email? Reach me directly at 
+            <a href="mailto:yw06618@gmail.com">yw06618 [at] gmail [dot] com</a>
+        </p>
+        <p class="footer-note">© 2026 Yvonne Wambui. Built with HTML & CSS.</p>
+    </footer>
+    <!-- JAVASCRIPT TO HANDLE FORM SUBMISSION AND RESET -->
+    <script>
+        const form = document.getElementById('contact-form');
+        const successMessage = document.getElementById('success-message');
+
+        form.addEventListener('submit', async function(event) {
+            event.preventDefault(); // Stops the page from reloading/jumping
+
+            const data = new FormData(form);
+
+            // Send the data to Formspree
+            const response = await fetch(form.action, {
+                method: form.method,
+                body: data,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            });
+
+            if (response.ok) {
+                // THIS IS THE MAGIC LINE THAT CLEARS THE FORM!
+                form.reset(); 
+                
+                // Show the success message
+                successMessage.style.display = 'block';
+                
+                // Hide the message after 5 seconds
+                setTimeout(() => {
+                    successMessage.style.display = 'none';
+                }, 5000);
+            } else {
+                alert('Oops! There was a problem sending your message.');
+            }
+        });
+    </script>
 </body>
 </html>
